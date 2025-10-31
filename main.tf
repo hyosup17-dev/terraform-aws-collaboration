@@ -20,7 +20,11 @@ provider "aws" {
   default_tags {
     tags = {
       Project = "Coffee-Mug-Cake"
+<<<<<<< HEAD
+      Owner   = "tom"
+=======
       Owner   = "jerry"
+>>>>>>> cacfe99e550591337b6279537cce12d1cee736cf
     }
   }
 }
